@@ -1,0 +1,16 @@
+:root {
+  --bg-cream: #FAF7F0;       /* Main background color from the logo */
+  --primary-teal: #3A7D80;   /* Text and prominent elements (EUNOIA teal) */
+  --accent-sage: #90B7A7;    /* Secondary elements, graduation cap tone */
+  --accent-star: #FDF1CE;    /* Star yellow - great for highlights/cards */
+  --accent-coral: #E88D7D;   /* Flower pink/coral - great for buttons/alerts */
+  --text-dark: #224244;      /* Dark teal for readable text */
+  --card-white: #FFFFFF;     /* Pure white for content containers */
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
